@@ -9,7 +9,7 @@ export default function LinkCard({ href, label }: LinkCardProps) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex w-full items-center justify-center rounded-full border border-zinc-200 bg-white px-6 py-4 text-base font-medium text-zinc-900 shadow-sm transition-colors hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-50 dark:hover:bg-zinc-800"
+      className="flex w-full items-center justify-center rounded-2xl border border-white/60 bg-white/40 px-6 py-4 text-base font-medium text-[#3a2e28] shadow-[0_4px_20px_-6px_rgba(154,90,40,0.25)] backdrop-blur-md transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-white/60 hover:shadow-[0_10px_24px_-8px_rgba(154,90,40,0.3)] active:translate-y-0"
     >
       {label}
     </a>
