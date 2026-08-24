@@ -1,4 +1,4 @@
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 
 const profile = {
   name: "시공의혁명가",
@@ -7,9 +7,9 @@ const profile = {
 };
 
 const links = [
-  { label: "📱 GitHub", href: "https://github.com/iftheday" },
-  { label: "🇰🇷 블로그", href: "https://m.blog.naver.com/iftheday" },
-  { label: "📧 이메일", href: "mailto:iftheday@naver.com" },
+  { id: "github", label: "📱 GitHub", href: "https://github.com/iftheday" },
+  { id: "blog", label: "🇰🇷 블로그", href: "https://m.blog.naver.com/iftheday" },
+  { id: "email", label: "📧 이메일", href: "mailto:iftheday@naver.com" },
 ];
 
 export default function Home() {
@@ -34,11 +34,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="flex w-full flex-col gap-4">
-          {links.map((link) => (
-            <LinkCard key={link.label} href={link.href} label={link.label} />
-          ))}
-        </div>
+        <LinkList links={links} />
       </main>
     </div>
   );
